@@ -17,7 +17,8 @@ We engineer full-stack web platforms, open-source civic software, citation-groun
 
 | Repository | Focus | License / Stack |
 | --- | --- | --- |
-| [**village-desk**](https://github.com/Agints/village-desk) | Open-source municipal 3-1-1 case desk, offline crew work orders, ordinance search, and [Water &amp; Utility self-service portal](https://agints.com/village-desk/utility) ([Live Desk](https://agints.com/village-desk/)) | Apache 2.0 · Node.js / TypeScript / SQLite |
+| [**village-desk**](https://github.com/Agints/village-desk) | Open-source municipal 3-1-1 case desk, offline crew work orders, and ordinance search ([Live Desk](https://agints.com/village-desk/)) | Apache 2.0 · Node.js / TypeScript / SQLite |
+| [**village-desk-water-utility**](https://github.com/Agints/village-desk-water-utility) | Standalone Water &amp; Utility self-service portal: multi-account CIS ops, event-sourced rollback, AMI leak alerts, GIS banners &amp; SAQ-A checkout ([Live Demo](https://agints.com/village-desk/utility)) | Apache 2.0 · Node.js / TypeScript / SQLite / Postgres |
 | [**agints-claude-plugins**](https://github.com/Agints/agints-claude-plugins) | Modular AI job-agent plugins with explicit permission gates and reproducible workflows | Open source · Claude Code / MCP |
 | [**edets-cursor-plugin**](https://github.com/Agints/edets-cursor-plugin) | Production Streamable HTTP MCP server integration for Cursor | Open source · MCP / Streamable HTTP |
 
