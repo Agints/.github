@@ -32,6 +32,6 @@ We engineer full-stack web platforms, open-source civic and public-safety softwa
 
 ---
 
-[agints.com](https://agints.com) · [Government & Capabilities](https://agints.com/government/) · [Azulendar Public-Safety Demo](https://azulendar.com/lite/) · [Village Desk Utility Demo](https://agints.com/village-desk/utility) · [About](https://agints.com/about/) · [Notes](https://agints.com/blog/) · [info@agints.com](mailto:info@agints.com)
+[agints.com](https://agints.com) · [Software Portfolio (Live Sandboxes)](https://agints.com/products/) · [Government & Capabilities](https://agints.com/government/) · [Azulendar Demo](https://agints.com/azulendar/) · [Village Desk Utility Demo](https://agints.com/village-desk/utility) · [Parks & Rec Demo](https://agints.com/village-desk/parks/) · [About](https://agints.com/about/) · [info@agints.com](mailto:info@agints.com)
 
 <sub>Public-sector contracting entity: GESHA LLC (Wyoming LLC) · SAM.gov UEI `MNDBBR59FNG5` · NAICS `541511`, `541512`, `541519`, `518210`</sub>
