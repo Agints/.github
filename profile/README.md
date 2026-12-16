@@ -29,6 +29,7 @@ We engineer full-stack web platforms, open-source civic and public-safety softwa
 - **Open architecture & zero lock-in:** Standard runtimes (Python, Node.js, PostgreSQL/SQLite, Docker) deployable on US GovCloud, sovereign EU cloud tenants, or on-prem agency infrastructure.
 - **Public-sector readiness:** WCAG 2.1 AA / Section 508 semantic markup, SAML 2.0 / OIDC SSO (Microsoft Entra ID, Okta), append-only audit trails, `publiccode.yml` metadata, and one-click Excel/PDF/CSV/JSON export.
 - **Deterministic verification:** Every automated workflow, scheduling guardrail, and retrieval answer runs against explicit finish lines, citation checks, and human-approval gates.
+- **24/7/365 support & multi-cloud continuity:** Proactive self-healing telemetry, 1-click in-app instant fixes and guided walkthroughs, Ring-1 full-manual Gini phone training & troubleshooting, `<60s` live engineering triage (weekends and holidays included), and multi-region / multi-provider zero-data-loss failover (`RPO = 0`).
 
 ---
 
