@@ -30,7 +30,6 @@ Focused on **Winter 2026 enterprise & public-sector deployments**, we engineer m
 | [**village-desk-water-utility**](https://github.com/Agints/village-desk-water-utility) | Standalone Water &amp; Utility self-service portal: multi-account CIS ops, event-sourced rollback, AMI leak alerts, GIS banners &amp; SAQ-A checkout ([Live Demo](https://agints.com/village-desk/utility)) | Apache 2.0 · Node.js / TypeScript / SQLite / Postgres |
 | [**village-desk-parks-recreation**](https://github.com/Agints/village-desk-parks-recreation) | Municipal Parks, Recreation, Aquatics &amp; Facility Management platform with `$0` software transaction markup and BYO municipal payment settlement | Apache 2.0 · Node.js / SQLite / Postgres |
 | [**agints-claude-plugins**](https://github.com/Agints/agints-claude-plugins) | Modular AI workflow-agent plugins with explicit permission gates and reproducible execution | Open source · Claude Code / MCP |
-| [**edets-cursor-plugin**](https://github.com/Agints/edets-cursor-plugin) | Production Streamable HTTP MCP server integration for Cursor | Open source · MCP / Streamable HTTP |
 
 ## Security, Compliance & Delivery Standards
 
